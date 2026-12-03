@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "folds": 2,
+  "trees": 10,
+  "shap_sample_max": 32,
+  "performance_sample": "entire test fold",
+  "status": "completed reduced pilot"
+}

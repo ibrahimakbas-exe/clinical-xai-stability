@@ -1,0 +1,19 @@
+
+[CKD] shape=(400, 24), pos=250/400 (0.625)
+  fold 1/2 complete
+  fold 2/2 complete
+
+[CERVICAL] shape=(835, 28), pos=54/835 (0.065)
+  fold 1/2 complete
+  fold 2/2 complete
+
+[PIMA] shape=(768, 8), pos=268/768 (0.349)
+  fold 1/2 complete
+  fold 2/2 complete
+
+[FRAMINGHAM] shape=(4240, 15), pos=644/4240 (0.152)
+  fold 1/2 complete
+  fold 2/2 complete
+
+Done! Saved results to /mnt/data/pilot/
+  Model fits (factorial): 216 | Noise floor fits: 24

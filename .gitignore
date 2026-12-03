@@ -5,3 +5,6 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 Thumbs.db
+# Raw clinical records: do not publish without verified redistribution rights.
+data/*.csv
+*.docx
